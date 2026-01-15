@@ -1,0 +1,12 @@
+casino:
+  commands:
+    register: "register"
+    deposit: "deposit"
+    withdraw: "withdraw"
+    playBlackjack: "playblackjack"
+    playSlots: "playslots"
+    playRoulette: "playroulette"
+  games:
+    blackjack: "Blackjack"
+    slots: "Slots"
+    roulette: "Roulette"
